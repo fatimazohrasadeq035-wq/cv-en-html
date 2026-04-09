@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fatima Zohra Sadeq - CV</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eee;
+        }
+
+        .container {
+            display: flex;
+            width: 900px;
+            margin: 30px auto;
+            background: #fff;
+        }
+
+        /* LEFT SIDE */
+        .left {
+            width: 35%;
+            background: #d6c7bf;
+            padding: 20px;
+        }
+
+        .left img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .section {
+            margin-top: 25px;
+        }
+
+        .section h3 {
+            font-size: 14px;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .section p, .section li {
+            font-size: 13px;
+            color: #333;
+        }
+
+        ul {
+            padding-left: 18px;
+        }
+
+        /* RIGHT SIDE */
+        .right {
+            width: 65%;
+            padding: 30px;
+            background: #f4f4f4;
+        }
+
+        .name {
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .title {
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .right h3 {
+            font-size: 14px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .right p, .right li {
+            font-size: 13px;
+            color: #333;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT -->
+    <div class="left">
+        <img src="your-photo.jpg" alt="Profile Photo">
+
+        <div class="section">
+            <h3>PROFILE</h3>
+            <p>
+                Artificial Intelligence student at the Faculté Polydisciplinaire de Ouarzazate,
+                specializing in Artificial Intelligence and Software Engineering.
+                Passionate about machine learning, problem solving, and building intelligent systems.
+                Motivated, organized, and eager to gain practical experience in the tech field.
+            </p>
+        </div>
+
+        <div class="section">
+            <h3>CONTACT ME</h3>
+            <p>📞 0671780348</p>
+            <p>✉️ fatimzohraadeq05@gmail.com</p>
+            <p>📍 Morocco</p>
+        </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+        <div class="name">FATIMA ZOHRA SADEQ</div>
+        <div class="title">AI Student | Software Engineering</div>
+
+        <h3>EDUCATION</h3>
+        <p><strong>Faculté Polydisciplinaire de Ouarzazate</strong><br>
+        2024 - Present<br>
+        Bachelor's Degree in Artificial Intelligence & Software Engineering</p>
+
+        <p><strong>High School Diploma (Baccalaureate)</strong><br>
+        2023 - 2024</p>
+
+        <h3>LANGUAGE</h3>
+        <ul>
+            <li>Arabic: Native</li>
+            <li>French: Good</li>
+            <li>English: Good</li>
+        </ul>
+
+        <h3>COMPUTER SKILLS</h3>
+        <ul>
+            <li>Programming in C</li>
+            <li>Basics of Python</li>
+            <li>Algorithms & Data Structures</li>
+        </ul>
+
+    </div>
+
+</div>
+
+</body>
+</html>Z
